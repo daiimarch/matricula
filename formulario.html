@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matrícula de Escuela D. M.</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <div class="container">
+    <h1>Formulario de Matrícula</h1>
+
+    <form id="formMatricula">
+      <div class="form-group">
+        <label for="nombre">Nombre completo del estudiante *</label>
+        <input type="text" id="nombre" placeholder="Ingrese el nombre completo">
+      </div>
+
+      <div class="form-group">
+        <label for="cedula">Cédula de identidad *</label>
+        <input type="text" id="cedula" placeholder="Ingrese la cédula">
+      </div>
+
+      <div class="form-group">
+        <label for="fecha">Fecha de nacimiento</label>
+        <input type="date" id="fecha">
+      </div>
+
+      <div class="form-group">
+        <label for="grado">Grado a matricular *</label>
+        <select id="grado">
+          <option value="">Seleccione...</option>
+          <option value="1">1°</option>
+          <option value="2">2°</option>
+          <option value="3">3°</option>
+          <option value="4">4°</option>
+          <option value="5">5°</option>
+          <option value="6">6°</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="encargado">Encargado/a *</label>
+        <input type="text" id="encargado" placeholder="Nombre del encargado">
+      </div>
+
+      <div class="form-group">
+        <label for="telefono">Teléfono de contacto *</label>
+        <input type="tel" id="telefono" placeholder="0000-0000">
+      </div>
+
+      <div class="form-group">
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" placeholder="ejemplo@gmail.com">
+      </div>
+
+      <div class="form-group">
+        <label for="seccion">Seleccione la sección *</label>
+        <select id="seccion">
+          <option value="">Seleccione un grado primero</option>
+        </select>
+      </div>
+
+      <p id="mensajeError" class="error"></p>
+
+      <div class="botones">
+        <button type="submit">Matricular</button>
+        <button type="reset" id="btnLimpiar">Limpiar</button>
+      </div>
+    </form>
+
+    <h2>Estudiantes Matriculados</h2>
+    <table id="tablaMatriculados">
+      <thead>
+        <tr>
+          <th>Matrícula</th>
+          <th>Nombre</th>
+          <th>Cédula</th>
+          <th>Fecha Nac.</th>
+          <th>Grado</th>
+          <th>Encargado</th>
+          <th>Teléfono</th>
+          <th>Correo</th>
+          <th>Sección</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
